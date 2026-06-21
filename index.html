@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heclo.id - Effortless Aesthetic Fashion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Heclo.id</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#featured" class="nav-link">Products</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Work on You,<br><span style="color: var(--primary-earth);">for You</span></h1>
+                <p>Outfit simpel yang bikin kamu terlihat rapi dan cantik di setiap saat.</p>
+                <a href="#featured" class="cta-button">
+                    <i class="fas fa-shopping-bag"></i> Lihat Koleksi
+                </a>
+            </div>
+            <div class="hero-image">
+                <img src="assets/img/hero.png" alt="Heclo Hero">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured -->
+    <section id="featured" class="featured">
+        <div class="section-title">
+            <h2>Produk Unggulan</h2>
+            <p>Koleksi terbaik kami yang siap menunjang gaya anda sehari-hari</p>
+        </div>
+
+        <!-- Carousel -->
+        <div class="carousel">
+            <div class="carousel-container" id="carousel-container">
+                <div class="carousel-slide" style="background: linear-gradient(135deg, #F9F7F4 0%, #EDE4D9 50%, #D9C2A6 100%);">
+                    <div class="product-info">
+                        <h3>Kemeja Linen Soft</h3>
+                        <div class="price">Rp 189.000</div>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background: linear-gradient(135deg, #F0F4F8 0%, #D9E4F0 50%, #BFA58E 100%);">
+                    <div class="product-info">
+                        <h3>T-Shirt Oversize</h3>
+                        <div class="price">Rp 129.000</div>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background: linear-gradient(135deg, #F4F9F0 0%, #E4F0E0 50%, #D9C2A6 100%);">
+                    <div class="product-info">
+                        <h3>Kemeja Flowy Basic</h3>
+                        <div class="price">Rp 169.000</div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-nav prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-nav next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1593774246371-10e4f808ec8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>Kemeja Linen Soft</h3>
+                    <div class="product-price">Rp 189.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1581655353564-df123a1eb820?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>T-Shirt Oversize Cotton</h3>
+                    <div class="product-price">Rp 129.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>Kemeja Flowy Basic</h3>
+                    <div class="product-price">Rp 169.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>T-Shirt Minimalist</h3>
+                    <div class="product-price">Rp 139.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>Kemeja Button Down</h3>
+                    <div class="product-price">Rp 199.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image" style="background-image: url('https://images.unsplash.com/photo-1591370871779-8b6f659fcf87?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                <div class="product-info">
+                    <h3>T-Shirt Relax Fit</h3>
+                    <div class="product-price">Rp 149.000</div>
+                    <div class="product-links">
+                        <a href="https://shopee.co.id/product" target="_blank" class="shop-link shopee-link" data-text="Shopee">
+                            <i class="fab fa-shopee"></i>
+                            <span class="btn-text">Shopee</span>
+                        </a>
+                        <a href="https://shop.tiktok.com/" target="_blank" class="shop-link tiktok-link" data-text="TikTok Shop">
+                            <i class="fab fa-tiktok"></i>
+                            <span class="btn-text">TikTok</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="#" class="category-btn">Lihat Semua Produk</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Siap Tampil<br><span style="color: var(--primary-earth);">Effortless?</span></h2>
+        <p>Hubungi kami untuk informasi lebih lanjut atau custom order. Tim Heclo.id siap membantu Anda menemukan gaya terbaik.</p>
+        <a href="https://wa.me/6281234567890?text=Halo%20Heclo.id%2C%20saya%20tertarik%20dengan%20koleksi%20Anda!" target="_blank" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> Chat WhatsApp
+        </a>
+    </section>
+
+    <script src="script/awan-script.js"></script>
+</body>
+</html>
